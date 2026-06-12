@@ -1,0 +1,14 @@
+{
+  "name": "nuxt-island-function-prop-repro",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "nuxi dev",
+    "build": "nuxi build",
+    "generate": "nuxi generate"
+  },
+  "dependencies": {
+    "nuxt": "^4.4.6",
+    "vue": "latest"
+  }
+}
